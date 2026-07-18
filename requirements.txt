@@ -1,0 +1,10 @@
+customtkinter
+qrcode
+pymysql
+datetime
+matplotlib
+pandas
+pillow
+tkcalendar
+
+

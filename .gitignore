@@ -1,0 +1,10 @@
+# Default ignored files
+__pycache__/
+*.pyc
+
+.venv/
+.env
+.vscode/
+
+/shelf/
+/workspace.xml
